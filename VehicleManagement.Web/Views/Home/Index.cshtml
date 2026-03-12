@@ -1,0 +1,36 @@
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="page-header">
+    <h1>Dashboard</h1>
+</div>
+
+<div class="dashboard-cards">
+    <div class="dashboard-card">
+        <div class="card-value">Welcome</div>
+        <div class="card-label">@User.Identity?.Name</div>
+    </div>
+    <div class="dashboard-card">
+        <div class="card-value">
+            <i class="bi bi-truck text-primary"></i>
+        </div>
+        <div class="card-label">Vehicle Management System</div>
+    </div>
+    <div class="dashboard-card">
+        <div class="card-value">
+            <i class="bi bi-speedometer2 text-success"></i>
+        </div>
+        <div class="card-label">Quick Access</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">Getting Started</h5>
+        <p class="card-text">Use the sidebar menu to navigate through the application. Access the Vehicle module under Master to manage your fleet.</p>
+        <a asp-controller="Vehicle" asp-action="Index" class="btn btn-primary">
+            <i class="bi bi-truck"></i> Go to Vehicles
+        </a>
+    </div>
+</div>

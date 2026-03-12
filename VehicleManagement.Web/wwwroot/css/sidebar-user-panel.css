@@ -1,0 +1,96 @@
+:root {
+    --sidebar-user-panel-bg: #243342;
+    --sidebar-user-panel-hover: #3b4b5c;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    overflow-y: hidden;
+}
+
+.sidebar-nav {
+    flex: 1 1 auto;
+    overflow-y: auto;
+}
+
+.sidebar-user-panel {
+    padding: 0.85rem 1.25rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    background: var(--sidebar-user-panel-bg);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.sidebar-user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.sidebar-user-avatar i {
+    font-size: 1.4rem;
+    color: #ecf0f1;
+}
+
+.sidebar-user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    min-width: 0;
+}
+
+.sidebar-user-name {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #ecf0f1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.sidebar-user-logout-form {
+    margin: 0;
+}
+
+.sidebar-user-logout-button {
+    padding: 0.25rem 0.75rem;
+    font-size: 0.8rem;
+    border-radius: 999px;
+    border-width: 1px;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sidebar-user-logout-button:hover {
+    background-color: var(--sidebar-user-panel-hover);
+    border-color: transparent;
+    color: #ffffff;
+    box-shadow: 0 0 0 0.05rem rgba(255,255,255,0.35);
+}
+
+/* Hide the original top-right login/logout UI while preserving functionality */
+.top-navbar .navbar-nav {
+    display: none !important;
+}
+
+@media (max-width: 768px) {
+    .sidebar-user-panel {
+        padding: 0.75rem 1rem;
+    }
+
+    .sidebar-user-name {
+        font-size: 0.9rem;
+    }
+
+    .sidebar-user-avatar {
+        width: 36px;
+        height: 36px;
+    }
+}
+

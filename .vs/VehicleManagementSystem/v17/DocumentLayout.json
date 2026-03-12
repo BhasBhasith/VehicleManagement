@@ -1,0 +1,289 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\VehicleManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F1BFFFA0-B2C9-48E5-98FA-7CC456CA7607}|VehicleManagement.Web\\VehicleManagement.Web.csproj|c:\\vehiclemanagement\\vehiclemanagement.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F1BFFFA0-B2C9-48E5-98FA-7CC456CA7607}|VehicleManagement.Web\\VehicleManagement.Web.csproj|solutionrelative:vehiclemanagement.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1BFFFA0-B2C9-48E5-98FA-7CC456CA7607}|VehicleManagement.Web\\VehicleManagement.Web.csproj|c:\\vehiclemanagement\\vehiclemanagement.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F1BFFFA0-B2C9-48E5-98FA-7CC456CA7607}|VehicleManagement.Web\\VehicleManagement.Web.csproj|solutionrelative:vehiclemanagement.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1BFFFA0-B2C9-48E5-98FA-7CC456CA7607}|VehicleManagement.Web\\VehicleManagement.Web.csproj|c:\\vehiclemanagement\\vehiclemanagement.web\\services\\menuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1BFFFA0-B2C9-48E5-98FA-7CC456CA7607}|VehicleManagement.Web\\VehicleManagement.Web.csproj|solutionrelative:vehiclemanagement.web\\services\\menuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACBF8AD-B848-4621-8065-64FDFA67476D}|VehicleManagement.Application\\VehicleManagement.Application.csproj|c:\\vehiclemanagement\\vehiclemanagement.application\\commands\\createcompanycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ACBF8AD-B848-4621-8065-64FDFA67476D}|VehicleManagement.Application\\VehicleManagement.Application.csproj|solutionrelative:vehiclemanagement.application\\commands\\createcompanycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B872CA-2296-4F2D-A71E-AAF65687B027}|VehicleManagement.Infrastructure\\VehicleManagement.Infrastructure.csproj|c:\\vehiclemanagement\\vehiclemanagement.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0B872CA-2296-4F2D-A71E-AAF65687B027}|VehicleManagement.Infrastructure\\VehicleManagement.Infrastructure.csproj|solutionrelative:vehiclemanagement.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACBF8AD-B848-4621-8065-64FDFA67476D}|VehicleManagement.Application\\VehicleManagement.Application.csproj|c:\\vehiclemanagement\\vehiclemanagement.application\\queries\\getemployeelistquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ACBF8AD-B848-4621-8065-64FDFA67476D}|VehicleManagement.Application\\VehicleManagement.Application.csproj|solutionrelative:vehiclemanagement.application\\queries\\getemployeelistquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B872CA-2296-4F2D-A71E-AAF65687B027}|VehicleManagement.Infrastructure\\VehicleManagement.Infrastructure.csproj|c:\\vehiclemanagement\\vehiclemanagement.infrastructure\\database\\scripts\\01_createvehicletable.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E0B872CA-2296-4F2D-A71E-AAF65687B027}|VehicleManagement.Infrastructure\\VehicleManagement.Infrastructure.csproj|solutionrelative:vehiclemanagement.infrastructure\\database\\scripts\\01_createvehicletable.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACBF8AD-B848-4621-8065-64FDFA67476D}|VehicleManagement.Application\\VehicleManagement.Application.csproj|c:\\vehiclemanagement\\vehiclemanagement.application\\queries\\getprojectlistquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ACBF8AD-B848-4621-8065-64FDFA67476D}|VehicleManagement.Application\\VehicleManagement.Application.csproj|solutionrelative:vehiclemanagement.application\\queries\\getprojectlistquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B872CA-2296-4F2D-A71E-AAF65687B027}|VehicleManagement.Infrastructure\\VehicleManagement.Infrastructure.csproj|c:\\vehiclemanagement\\vehiclemanagement.infrastructure\\database\\scripts\\03_createprojecttable.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E0B872CA-2296-4F2D-A71E-AAF65687B027}|VehicleManagement.Infrastructure\\VehicleManagement.Infrastructure.csproj|solutionrelative:vehiclemanagement.infrastructure\\database\\scripts\\03_createprojecttable.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B872CA-2296-4F2D-A71E-AAF65687B027}|VehicleManagement.Infrastructure\\VehicleManagement.Infrastructure.csproj|c:\\vehiclemanagement\\vehiclemanagement.infrastructure\\database\\scripts\\03_createcompanytable.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E0B872CA-2296-4F2D-A71E-AAF65687B027}|VehicleManagement.Infrastructure\\VehicleManagement.Infrastructure.csproj|solutionrelative:vehiclemanagement.infrastructure\\database\\scripts\\03_createcompanytable.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B872CA-2296-4F2D-A71E-AAF65687B027}|VehicleManagement.Infrastructure\\VehicleManagement.Infrastructure.csproj|c:\\vehiclemanagement\\vehiclemanagement.infrastructure\\database\\scripts\\02_updatevehicletable.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E0B872CA-2296-4F2D-A71E-AAF65687B027}|VehicleManagement.Infrastructure\\VehicleManagement.Infrastructure.csproj|solutionrelative:vehiclemanagement.infrastructure\\database\\scripts\\02_updatevehicletable.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACBF8AD-B848-4621-8065-64FDFA67476D}|VehicleManagement.Application\\VehicleManagement.Application.csproj|c:\\vehiclemanagement\\vehiclemanagement.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ACBF8AD-B848-4621-8065-64FDFA67476D}|VehicleManagement.Application\\VehicleManagement.Application.csproj|solutionrelative:vehiclemanagement.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACBF8AD-B848-4621-8065-64FDFA67476D}|VehicleManagement.Application\\VehicleManagement.Application.csproj|c:\\vehiclemanagement\\vehiclemanagement.application\\services\\vehicleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ACBF8AD-B848-4621-8065-64FDFA67476D}|VehicleManagement.Application\\VehicleManagement.Application.csproj|solutionrelative:vehiclemanagement.application\\services\\vehicleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "VehicleManagement.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "VehicleManagement.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T07:49:43.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateCompanyCommand.cs",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Application\\Commands\\CreateCompanyCommand.cs",
+              "RelativeDocumentMoniker": "VehicleManagement.Application\\Commands\\CreateCompanyCommand.cs",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Application\\Commands\\CreateCompanyCommand.cs",
+              "RelativeToolTip": "VehicleManagement.Application\\Commands\\CreateCompanyCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T07:46:03.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetProjectListQuery.cs",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Application\\Queries\\GetProjectListQuery.cs",
+              "RelativeDocumentMoniker": "VehicleManagement.Application\\Queries\\GetProjectListQuery.cs",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Application\\Queries\\GetProjectListQuery.cs",
+              "RelativeToolTip": "VehicleManagement.Application\\Queries\\GetProjectListQuery.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIA7wAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T07:02:55.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "03_CreateProjectTable.sql",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Infrastructure\\Database\\Scripts\\03_CreateProjectTable.sql",
+              "RelativeDocumentMoniker": "VehicleManagement.Infrastructure\\Database\\Scripts\\03_CreateProjectTable.sql",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Infrastructure\\Database\\Scripts\\03_CreateProjectTable.sql",
+              "RelativeToolTip": "VehicleManagement.Infrastructure\\Database\\Scripts\\03_CreateProjectTable.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-12T06:56:10.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "03_CreateCompanyTable.sql",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Infrastructure\\Database\\Scripts\\03_CreateCompanyTable.sql",
+              "RelativeDocumentMoniker": "VehicleManagement.Infrastructure\\Database\\Scripts\\03_CreateCompanyTable.sql",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Infrastructure\\Database\\Scripts\\03_CreateCompanyTable.sql",
+              "RelativeToolTip": "VehicleManagement.Infrastructure\\Database\\Scripts\\03_CreateCompanyTable.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-12T06:56:01.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "02_UpdateVehicleTable.sql",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Infrastructure\\Database\\Scripts\\02_UpdateVehicleTable.sql",
+              "RelativeDocumentMoniker": "VehicleManagement.Infrastructure\\Database\\Scripts\\02_UpdateVehicleTable.sql",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Infrastructure\\Database\\Scripts\\02_UpdateVehicleTable.sql",
+              "RelativeToolTip": "VehicleManagement.Infrastructure\\Database\\Scripts\\02_UpdateVehicleTable.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-12T06:55:55.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "01_CreateVehicleTable.sql",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Infrastructure\\Database\\Scripts\\01_CreateVehicleTable.sql",
+              "RelativeDocumentMoniker": "VehicleManagement.Infrastructure\\Database\\Scripts\\01_CreateVehicleTable.sql",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Infrastructure\\Database\\Scripts\\01_CreateVehicleTable.sql",
+              "RelativeToolTip": "VehicleManagement.Infrastructure\\Database\\Scripts\\01_CreateVehicleTable.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-12T06:55:34.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "VehicleManagement.Web\\appsettings.json",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Web\\appsettings.json",
+              "RelativeToolTip": "VehicleManagement.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-12T06:52:32.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "VehicleManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "VehicleManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAUwBAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:40:24.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VehicleService.cs",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Application\\Services\\VehicleService.cs",
+              "RelativeDocumentMoniker": "VehicleManagement.Application\\Services\\VehicleService.cs",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Application\\Services\\VehicleService.cs",
+              "RelativeToolTip": "VehicleManagement.Application\\Services\\VehicleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:19:04.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "VehicleManagement.Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "VehicleManagement.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:07:35.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenuService.cs",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Web\\Services\\MenuService.cs",
+              "RelativeDocumentMoniker": "VehicleManagement.Web\\Services\\MenuService.cs",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Web\\Services\\MenuService.cs",
+              "RelativeToolTip": "VehicleManagement.Web\\Services\\MenuService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:06:24.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetEmployeeListQuery.cs",
+              "DocumentMoniker": "C:\\VehicleManagement\\VehicleManagement.Application\\Queries\\GetEmployeeListQuery.cs",
+              "RelativeDocumentMoniker": "VehicleManagement.Application\\Queries\\GetEmployeeListQuery.cs",
+              "ToolTip": "C:\\VehicleManagement\\VehicleManagement.Application\\Queries\\GetEmployeeListQuery.cs",
+              "RelativeToolTip": "VehicleManagement.Application\\Queries\\GetEmployeeListQuery.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T05:25:04.057Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

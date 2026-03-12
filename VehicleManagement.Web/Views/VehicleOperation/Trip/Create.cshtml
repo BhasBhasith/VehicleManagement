@@ -1,0 +1,129 @@
+@model VehicleManagement.Web.Models.CreateTripViewModel
+@{
+    ViewData["Title"] = "Add Trip";
+}
+
+<div class="page-header">
+    <h1>Add Trip</h1>
+    <a asp-controller="Trip" asp-action="Index" class="btn btn-outline-secondary">
+        <i class="bi bi-arrow-left"></i> Back to List
+    </a>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <form asp-controller="Trip" asp-action="Create" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            
+            <h6 class="border-bottom pb-2 mb-3">Trip Details</h6>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="DriverName" class="form-label"></label>
+                    <input asp-for="DriverName" class="form-control" />
+                    <span asp-validation-for="DriverName" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="VehicleName" class="form-label"></label>
+                    <input asp-for="VehicleName" class="form-control" />
+                    <span asp-validation-for="VehicleName" class="text-danger"></span>
+                </div>
+                <div class="col-md-12 mb-3">
+                    <label asp-for="SiteLocationAddress" class="form-label"></label>
+                    <input asp-for="SiteLocationAddress" class="form-control" />
+                    <span asp-validation-for="SiteLocationAddress" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="FromDate" class="form-label"></label>
+                    <input asp-for="FromDate" class="form-control" type="date" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ToDate" class="form-label"></label>
+                    <input asp-for="ToDate" class="form-control" type="date" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="FromTime" class="form-label"></label>
+                    <input asp-for="FromTime" class="form-control" type="time" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ToTime" class="form-label"></label>
+                    <input asp-for="ToTime" class="form-control" type="time" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="MaterialType" class="form-label"></label>
+                    <input asp-for="MaterialType" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="MaterialWeight" class="form-label"></label>
+                    <input asp-for="MaterialWeight" class="form-control" type="number" step="0.01" />
+                </div>
+            </div>
+
+            <h6 class="border-bottom pb-2 mb-3 mt-4">Distance & Fuel</h6>
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <label asp-for="KmStart" class="form-label"></label>
+                    <input asp-for="KmStart" class="form-control" type="number" step="0.01" />
+                </div>
+                <div class="col-md-4 mb-3">
+                    <label asp-for="KmEnd" class="form-label"></label>
+                    <input asp-for="KmEnd" class="form-control" type="number" step="0.01" />
+                </div>
+                <div class="col-md-4 mb-3">
+                    <label asp-for="FuelUsed" class="form-label"></label>
+                    <input asp-for="FuelUsed" class="form-control" type="number" step="0.01" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="TollCharges" class="form-label"></label>
+                    <input asp-for="TollCharges" class="form-control" type="number" step="0.01" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ExtraCharges" class="form-label"></label>
+                    <input asp-for="ExtraCharges" class="form-control" type="number" step="0.01" />
+                </div>
+                <div class="col-md-12 mb-3">
+                    <label asp-for="Remarks" class="form-label"></label>
+                    <input asp-for="Remarks" class="form-control" />
+                </div>
+            </div>
+
+            <h6 class="border-bottom pb-2 mb-3 mt-4">Driver Payment</h6>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="PayRate" class="form-label"></label>
+                    <input asp-for="PayRate" class="form-control" type="number" step="0.01" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="DriverAllowance" class="form-label"></label>
+                    <input asp-for="DriverAllowance" class="form-control" type="number" step="0.01" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="DriverAdvancePayment" class="form-label"></label>
+                    <input asp-for="DriverAdvancePayment" class="form-control" type="number" step="0.01" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ClientBillAmount" class="form-label"></label>
+                    <input asp-for="ClientBillAmount" class="form-control" type="number" step="0.01" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="PaymentStatus" class="form-label"></label>
+                    <select asp-for="PaymentStatus" class="form-select" asp-items="Html.GetEnumSelectList<PaymentStatus>()"></select>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="InvoiceNumber" class="form-label"></label>
+                    <input asp-for="InvoiceNumber" class="form-control" />
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-check-lg"></i> Create Trip
+                </button>
+                <a asp-controller="Trip" asp-action="Index" class="btn btn-secondary">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

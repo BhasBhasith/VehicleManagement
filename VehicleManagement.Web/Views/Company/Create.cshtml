@@ -1,0 +1,121 @@
+@model VehicleManagement.Web.Models.CreateCompanyViewModel
+@{
+    ViewData["Title"] = "Add Company";
+}
+
+<div class="page-header">
+    <h1>Add Company</h1>
+    <a asp-action="Index" class="btn btn-outline-secondary">
+        <i class="bi bi-arrow-left"></i> Back to List
+    </a>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <form asp-action="Create" method="post" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <h6 class="border-bottom pb-2 mb-3">Basic Details</h6>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="CompanyName" class="form-label"></label>
+                    <input asp-for="CompanyName" class="form-control" />
+                    <span asp-validation-for="CompanyName" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="CompanyLogoFile" class="form-label"></label>
+                    <input asp-for="CompanyLogoFile" class="form-control" type="file" accept="image/*" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="CompanySealFile" class="form-label"></label>
+                    <input asp-for="CompanySealFile" class="form-control" type="file" accept="image/*" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="CompanyPhoneNumber" class="form-label"></label>
+                    <input asp-for="CompanyPhoneNumber" class="form-control" />
+                    <span asp-validation-for="CompanyPhoneNumber" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="CompanyEmailId" class="form-label"></label>
+                    <input asp-for="CompanyEmailId" class="form-control" type="email" />
+                    <span asp-validation-for="CompanyEmailId" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="SupportEmail" class="form-label"></label>
+                    <input asp-for="SupportEmail" class="form-control" type="email" />
+                    <span asp-validation-for="SupportEmail" class="text-danger"></span>
+                </div>
+                <div class="col-md-12 mb-3">
+                    <label asp-for="CompanyAddress" class="form-label"></label>
+                    <textarea asp-for="CompanyAddress" class="form-control" rows="2"></textarea>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Pincode" class="form-label"></label>
+                    <input asp-for="Pincode" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Website" class="form-label"></label>
+                    <input asp-for="Website" class="form-control" type="url" />
+                    <span asp-validation-for="Website" class="text-danger"></span>
+                </div>
+            </div>
+
+            <h6 class="border-bottom pb-2 mb-3 mt-4">Tax Details</h6>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="GstNumber" class="form-label"></label>
+                    <input asp-for="GstNumber" class="form-control" />
+                    <span asp-validation-for="GstNumber" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="PanNumber" class="form-label"></label>
+                    <input asp-for="PanNumber" class="form-control" />
+                    <span asp-validation-for="PanNumber" class="text-danger"></span>
+                </div>
+            </div>
+
+            <h6 class="border-bottom pb-2 mb-3 mt-4">Bank Details</h6>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="BankName" class="form-label"></label>
+                    <input asp-for="BankName" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="BankAccountNumber" class="form-label"></label>
+                    <input asp-for="BankAccountNumber" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="IfscCode" class="form-label"></label>
+                    <input asp-for="IfscCode" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="BranchName" class="form-label"></label>
+                    <input asp-for="BranchName" class="form-control" />
+                </div>
+            </div>
+
+            <h6 class="border-bottom pb-2 mb-3 mt-4">Authorized Signatory</h6>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="AuthorizedSignatoryName" class="form-label"></label>
+                    <input asp-for="AuthorizedSignatoryName" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="AuthorizedSignatureImageFile" class="form-label"></label>
+                    <input asp-for="AuthorizedSignatureImageFile" class="form-control" type="file" accept="image/*" />
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-check-lg"></i> Create Company
+                </button>
+                <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

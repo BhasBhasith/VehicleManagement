@@ -1,0 +1,46 @@
+@model List<VehicleManagement.Web.Services.MenuService.MenuItem>
+@{
+    var menuId = 0;
+}
+<nav class="sidebar-nav">
+    <ul class="nav flex-column">
+        @foreach (var item in Model)
+        {
+            menuId++;
+            if (item.Children != null && item.Children.Count > 0)
+            {
+                var targetId = "menu-" + menuId;
+                <li class="nav-item">
+                    <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#@targetId" aria-expanded="false">
+                        <i class="bi @item.Icon"></i>
+                        <span>@item.Title</span>
+                        <i class="bi bi-chevron-down ms-auto"></i>
+                    </a>
+                    <div class="collapse" id="@targetId">
+                        <ul class="nav flex-column submenu">
+                            @foreach (var child in item.Children)
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link @(Context.Request.Path.Value?.StartsWith(child.Url ?? "", StringComparison.OrdinalIgnoreCase) == true ? "active" : "")" href="@child.Url">
+                                        <i class="bi @child.Icon"></i>
+                                        <span>@child.Title</span>
+                                    </a>
+                                </li>
+                            }
+                        </ul>
+                    </div>
+                </li>
+            }
+            else
+            {
+                var isActive = item.Url == "/" ? (Context.Request.Path.Value == "/" || string.IsNullOrEmpty(Context.Request.Path.Value?.TrimStart('/'))) : (item.Url != null && Context.Request.Path.Value?.StartsWith(item.Url, StringComparison.OrdinalIgnoreCase) == true);
+                <li class="nav-item">
+                    <a class="nav-link @(isActive ? "active" : "")" href="@item.Url">
+                        <i class="bi @item.Icon"></i>
+                        <span>@item.Title</span>
+                    </a>
+                </li>
+            }
+        }
+    </ul>
+</nav>

@@ -1,0 +1,118 @@
+@model VehicleManagement.Web.Models.CreateProjectViewModel
+@{
+    ViewData["Title"] = "Add Project";
+}
+
+<div class="page-header">
+    <h1>Add Project</h1>
+    <a asp-action="Index" class="btn btn-outline-secondary">
+        <i class="bi bi-arrow-left"></i> Back to List
+    </a>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <form asp-action="Create" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <h6 class="border-bottom pb-2 mb-3">Client Details</h6>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ClientName" class="form-label"></label>
+                    <input asp-for="ClientName" class="form-control" />
+                    <span asp-validation-for="ClientName" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ClientContactPerson" class="form-label"></label>
+                    <input asp-for="ClientContactPerson" class="form-control" />
+                    <span asp-validation-for="ClientContactPerson" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ClientPhoneNumber" class="form-label"></label>
+                    <input asp-for="ClientPhoneNumber" class="form-control" />
+                    <span asp-validation-for="ClientPhoneNumber" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ClientEmail" class="form-label"></label>
+                    <input asp-for="ClientEmail" class="form-control" type="email" />
+                    <span asp-validation-for="ClientEmail" class="text-danger"></span>
+                </div>
+            </div>
+
+            <h6 class="border-bottom pb-2 mb-3 mt-4">Project Details</h6>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ProjectName" class="form-label"></label>
+                    <input asp-for="ProjectName" class="form-control" />
+                    <span asp-validation-for="ProjectName" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="SiteAddress" class="form-label"></label>
+                    <input asp-for="SiteAddress" class="form-control" />
+                    <span asp-validation-for="SiteAddress" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="GpsLocation" class="form-label"></label>
+                    <input asp-for="GpsLocation" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="AgreementDate" class="form-label"></label>
+                    <input asp-for="AgreementDate" class="form-control" type="date" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ProjectEstimationFrom" class="form-label"></label>
+                    <input asp-for="ProjectEstimationFrom" class="form-control" type="date" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ProjectEstimationTo" class="form-label"></label>
+                    <input asp-for="ProjectEstimationTo" class="form-control" type="date" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ProjectEstimatedBudget" class="form-label"></label>
+                    <input asp-for="ProjectEstimatedBudget" class="form-control" type="number" step="0.01" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ProjectStatus" class="form-label"></label>
+                    <select asp-for="ProjectStatus" asp-items="Html.GetEnumSelectList<ProjectStatus>()" class="form-select"></select>
+                </div>
+                <div class="col-md-12 mb-3">
+                    <label asp-for="ProjectDescription" class="form-label"></label>
+                    <textarea asp-for="ProjectDescription" class="form-control" rows="3"></textarea>
+                </div>
+            </div>
+
+            <h6 class="border-bottom pb-2 mb-3 mt-4">Project Manager</h6>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ProjectManagerName" class="form-label"></label>
+                    <input asp-for="ProjectManagerName" class="form-control" />
+                    <span asp-validation-for="ProjectManagerName" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ProjectManagerContact" class="form-label"></label>
+                    <input asp-for="ProjectManagerContact" class="form-control" />
+                    <span asp-validation-for="ProjectManagerContact" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ProjectTeamMembers" class="form-label"></label>
+                    <input asp-for="ProjectTeamMembers" class="form-control" placeholder="Comma-separated names" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="BillingCycle" class="form-label"></label>
+                    <select asp-for="BillingCycle" asp-items="Html.GetEnumSelectList<BillingCycle>()" class="form-select"></select>
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-check-lg"></i> Create Project
+                </button>
+                <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

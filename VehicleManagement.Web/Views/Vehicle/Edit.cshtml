@@ -1,0 +1,108 @@
+@model VehicleManagement.Web.Models.EditVehicleViewModel
+@{
+    ViewData["Title"] = "Edit Vehicle";
+}
+
+<div class="page-header">
+    <h1>Edit Vehicle</h1>
+    <a asp-action="Index" class="btn btn-outline-secondary">
+        <i class="bi bi-arrow-left"></i> Back to List
+    </a>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <form asp-action="Edit" method="post">
+            <input type="hidden" asp-for="VehicleId" />
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            
+            <h6 class="border-bottom pb-2 mb-3">Basic Details</h6>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="VehicleName" class="form-label"></label>
+                    <input asp-for="VehicleName" class="form-control" />
+                    <span asp-validation-for="VehicleName" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="VehicleType" class="form-label"></label>
+                    <select asp-for="VehicleType" class="form-select" asp-items="Html.GetEnumSelectList<VehicleType>()"></select>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="LoadCapacity" class="form-label"></label>
+                    <input asp-for="LoadCapacity" class="form-control" type="number" step="0.01" />
+                    <span asp-validation-for="LoadCapacity" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="FuelType" class="form-label"></label>
+                    <select asp-for="FuelType" class="form-select" asp-items="Html.GetEnumSelectList<VehicleManagement.Domain.Enums.FuelType>()"></select>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="RegistrationNumber" class="form-label"></label>
+                    <input asp-for="RegistrationNumber" class="form-control" />
+                    <span asp-validation-for="RegistrationNumber" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="VehicleNumber" class="form-label"></label>
+                    <input asp-for="VehicleNumber" class="form-control" />
+                    <span asp-validation-for="VehicleNumber" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="OwnerType" class="form-label"></label>
+                    <select asp-for="OwnerType" class="form-select" asp-items="Html.GetEnumSelectList<OwnerType>()"></select>
+                </div>
+            </div>
+
+            <h6 class="border-bottom pb-2 mb-3 mt-4">Document Details</h6>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="InsuranceExpiryDate" class="form-label"></label>
+                    <input asp-for="InsuranceExpiryDate" class="form-control" type="date" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="PollutionCertificateExpiry" class="form-label"></label>
+                    <input asp-for="PollutionCertificateExpiry" class="form-control" type="date" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="PermitValidityDate" class="form-label"></label>
+                    <input asp-for="PermitValidityDate" class="form-control" type="date" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="FitnessCertificateExpiry" class="form-label"></label>
+                    <input asp-for="FitnessCertificateExpiry" class="form-control" type="date" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="RoadTaxValidity" class="form-label"></label>
+                    <input asp-for="RoadTaxValidity" class="form-control" type="date" />
+                </div>
+            </div>
+
+            <h6 class="border-bottom pb-2 mb-3 mt-4">Other Details</h6>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="OdometerReadingInitial" class="form-label"></label>
+                    <input asp-for="OdometerReadingInitial" class="form-control" type="number" step="0.01" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="VehicleModelYear" class="form-label"></label>
+                    <input asp-for="VehicleModelYear" class="form-control" type="number" />
+                    <span asp-validation-for="VehicleModelYear" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="AssignedDriver" class="form-label"></label>
+                    <input asp-for="AssignedDriver" class="form-control" />
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-check-lg"></i> Update Vehicle
+                </button>
+                <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
